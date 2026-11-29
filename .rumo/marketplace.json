@@ -1,7 +1,7 @@
 {
   "protocol": 1,
   "name": "mloureiro",
-  "description": "Feed integrations for agent-board",
+  "description": "Feed integrations for Rumo",
   "feeds": {
     "github": {
       "program": "feeds/github/board-feed-github",

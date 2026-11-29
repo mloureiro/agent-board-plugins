@@ -1,17 +1,17 @@
 # agent-board-plugins
 
-A marketplace of feed integrations for [agent-board](https://github.com/mloureiro/agent-board). An integration is a program the board runs on a timer to turn items from an outside system into tasks.
+A marketplace of feed integrations for [Rumo](https://github.com/mloureiro/rumo). An integration is a program the board runs on a timer to turn items from an outside system into tasks.
 
 ## Install
 
 ```sh
-board plugins install https://github.com/mloureiro/agent-board-plugins
+rumo plugins install https://github.com/mloureiro/agent-board-plugins
 ```
 
 The install clones this repository into the board's data directory and pins the commit it checked out. Updates never arrive on their own: the pin moves only when you run
 
 ```sh
-board plugins update mloureiro
+rumo plugins update mloureiro
 ```
 
 Integrations are then referred to as `mloureiro:<integration>`.
@@ -19,7 +19,7 @@ Integrations are then referred to as `mloureiro:<integration>`.
 ## Layout
 
 ```
-.agent-board/marketplace.json   the manifest the board reads
+.rumo/marketplace.json          the manifest the board reads
 feeds/<integration>/            one directory per integration, with its program
 tests/                          unit tests, including a check of the manifest
 ```

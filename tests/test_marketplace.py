@@ -4,7 +4,7 @@ import re
 import unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-MANIFEST = os.path.join(ROOT, ".agent-board", "marketplace.json")
+MANIFEST = os.path.join(ROOT, ".rumo", "marketplace.json")
 
 NAME = re.compile(r"^[a-z0-9][a-z0-9-]{0,39}$")
 SEGMENT = re.compile(r"^[A-Za-z0-9._-]+$")
