@@ -7,7 +7,7 @@ Turns the pull requests a GitHub search finds into board tasks. One action, `lis
 - `python3` 3.9 or newer.
 - [`gh`](https://cli.github.com), logged in (`gh auth login`), with access to the repositories you search.
 
-Both must be on the `PATH` the board's units run with, which is shorter than a terminal's. `board doctor` runs this integration's `doctor` under that `PATH` and tells you what is missing.
+Both must be on the `PATH` the board's units run with, which is shorter than a terminal's. `rumo doctor` runs this integration's `doctor` under that `PATH` and tells you what is missing.
 
 The program only reads: it makes one GraphQL search through `gh api graphql --paginate`. It never comments, reviews or changes a pull request.
 
@@ -44,12 +44,12 @@ The item's version is the head commit, followed by `@` and the time of the lates
 [feed.example.json](feed.example.json) is a feed entry. After installing the marketplace (see the repository's README), add it with
 
 ```sh
-board feeds add gh-reviews feeds/github/feed.example.json
-board doctor
-board feeds run gh-reviews
+rumo feeds add gh-reviews feeds/github/feed.example.json
+rumo doctor
+rumo feeds run gh-reviews
 ```
 
-Edit `repositories`, `dir`, `agent` and `lane` first. `dir` must be one of the directories `board dirs` lists.
+Edit `repositories`, `dir`, `agent` and `lane` first. `dir` must be one of the directories `rumo dirs` lists.
 
 ## Moving from `github-reviews.sh`
 
